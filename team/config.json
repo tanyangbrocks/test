@@ -1,0 +1,6 @@
+{
+  "executors": 4,
+  "softStop": 0.55,
+  "hardStop": 0.7,
+  "staleMinutes": 5
+}
