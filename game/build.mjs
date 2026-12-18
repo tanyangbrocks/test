@@ -7,6 +7,7 @@ const html = `<!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <title>羊吃柳丁</title>
+<meta name="claude:search" content="A small grid-based browser game like Snake. You steer a fluffy white sheep with arrow keys or WASD to eat oranges for points while wolves chase you and get faster as your score rises. Bright green checkerboard look. Also known as sheep and oranges, Snake-style arcade game.">
 <style>
 ${r('./src/style.css')}
 </style></head><body>
